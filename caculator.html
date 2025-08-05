@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <style>
+        #box{
+            border: 1px solid black;
+            width: 9cm;
+            height: 12cm;
+            margin-left: 12cm;
+            margin-top: 5cm;
+            background-color: black;
+            border-radius: 10px;
+        }
+         #box1{
+            border-bottom: 1px solid rgba(128, 128, 128, 0.988);
+             width: 8cm;
+            height: 2cm;
+            margin-left: 0.5cm;
+            margin-top: 0.6cm;
+            background-color: black;
+            font-size: large;
+             /* to disable user input */
+            pointer-events: none;
+             
+            
+
+         }
+          #box2{
+             border: 1px solid black;
+              width: 8cm;
+               margin-left: 0.5cm;
+            margin-top: 0.6cm;
+            height: 8cm;
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            
+            
+
+          }
+          .btn{
+            margin: 5px;
+            border-radius: 15px;
+            cursor: pointer;
+            
+          }
+         
+          #clear {
+  grid-column: span 4; /* Makes the button span 2 columns */
+  background-color:orange;
+  color: white;
+  font-weight: bold;
+  border-radius: 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+#clr{
+     background-color:orange;
+}
+
+    </style>
+</head>
+<body>
+     <div id="box">
+        <div >
+            <input type="text" id="box1" style="color: lightgrey " >
+        </div>
+        <div id="box2" >
+          <button class="btn"  onclick="btnclick('7')">7</button>
+          <button class="btn" onclick="btnclick('8')">8</button>
+          <button class="btn"  onclick="btnclick('9')">9</button>
+          <button class="btn"  onclick="btnclick('+')" id="clr">+</button>
+          <button class="btn"  onclick="btnclick('4')">4</button>
+
+          <button class="btn"  onclick="btnclick()">5</button>
+
+          <button class="btn"  onclick="btnclick('6')">6</button>
+          <button class="btn"  onclick="btnclick('*')" id="clr">x</button>
+          <button class="btn" onclick="btnclick('1')">1</button>
+          <button class="btn"  onclick="btnclick('2')">2</button>
+          <button class="btn" onclick="btnclick('3')">3</button>
+          <button class="btn" onclick="btnclick('-')" id="clr">-</button>
+          <button class="btn"  onclick="btnclick('0')">0</button>
+          <button class="btn"  onclick="btnclick('.')">.</button>
+          <button class="btn"  onclick="equalto( )">=</button>
+          <button class="btn"  onclick="btnclick('/')" id="clr">/</button>
+<button class="btn" id="clear" onclick="clearDisplay()">C</button>
+         
+          
+             
+        </div>
+         
+     </div>
+     <script src="calculator.js"></script> 
+</body>
+</html>
